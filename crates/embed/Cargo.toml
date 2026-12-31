@@ -21,8 +21,8 @@ sha2.workspace = true
 ort = { version = "=2.0.0-rc.14", default-features = false, features = ["std", "half", "tracing", "download-binaries", "copy-dylibs", "tls-rustls", "api-31"] }
 half = "=2.7.1"
 tokenizers = { version = "=0.23.2", default-features = false, features = ["onig"] }
-realfft = "=3.5.0"
-pdfium-render = "=0.9.4"
+realfft = "=3.5.1"
+pdfium-render = "=0.9.8"
 image = "=0.25.10"
 parakeet-rs = { version = "=0.4.1", default-features = false, features = ["cpu", "api-28"] }
 
@@ -36,7 +36,7 @@ heic = ["dep:libheif-rs"]
 [target.'cfg(target_os = "linux")'.dependencies]
 # Optional: the `heic` feature (default) turns it on. API level 1.17, the libheif Ubuntu
 # 24.04 ships (libheif-rs's default asks for 1.23).
-libheif-rs = { version = "=3.0.0", optional = true, default-features = false, features = ["v1_17"] }
+libheif-rs = { version = "=3.1.0", optional = true, default-features = false, features = ["v1_17"] }
 
 [dev-dependencies]
 tokio.workspace = true
